@@ -13,6 +13,7 @@ The application also integrates SHAP explainability to provide human-readable in
 
 ---
 <img width="959" height="473" alt="image" src="https://github.com/user-attachments/assets/daa0d2d9-9495-4239-8ffb-453d861b8be9" />
+<img width="959" height="477" alt="image" src="https://github.com/user-attachments/assets/ef710c65-5ad5-418f-8acf-3939d8786f20" />
 
 # 🚀 Features
 
