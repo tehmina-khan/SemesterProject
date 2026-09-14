@@ -12,6 +12,7 @@ The system was trained using a real-world cardiovascular dataset and deployed th
 The application also integrates SHAP explainability to provide human-readable insights into prediction results.
 
 ---
+<img width="959" height="473" alt="image" src="https://github.com/user-attachments/assets/daa0d2d9-9495-4239-8ffb-453d861b8be9" />
 
 # 🚀 Features
 
